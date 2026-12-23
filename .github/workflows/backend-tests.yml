@@ -23,4 +23,4 @@ jobs:
 
       - name: Run backend tests
         working-directory: backend
-        run: npm test || true
+        run: npm test
