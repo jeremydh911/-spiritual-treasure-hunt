@@ -1,12 +1,9 @@
-name: Backend tests
+name: backend-test
 
 on:
-  push:
-    paths:
-      - 'backend/**'
   pull_request:
-    paths:
-      - 'backend/**'
+  push:
+    branches: [main]
 
 jobs:
   backend-test:
